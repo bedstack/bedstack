@@ -29,7 +29,7 @@
   "trustedDependencies": [
     "@biomejs/biome"
   ],
-  "packageManager": "bun@1.3.2",
+  "packageManager": "bun@1.3.5",
   "engines": {
     "bun": "^1.3.2"
   },
